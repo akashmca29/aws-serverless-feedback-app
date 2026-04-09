@@ -4,6 +4,30 @@ Serverless AWS project using S3 static website hosting, API Gateway, Lambda, Dyn
 # AWS Serverless Feedback Application
 
 ---
+aws-serverless-feedback-app/
+│
+├── README.md
+├── architecture-diagram.png
+├── frontend/
+│   ├── index.html
+│   ├── style.css
+│   └── script.js
+├── lambda/
+│   └── lambda-function.py
+├── screenshots/
+│   ├── s3.png
+│   ├── api-gateway.png
+│   ├── lambda.png
+│   ├── dynamodb.png
+│   ├── cloudfront.png
+│   ├── route53.png
+│   ├── sns.png
+│   └── cloudwatch.png
+├── deployment-steps.md
+├── interview-questions.md
+├── resume-points.md
+├── security.md
+└── cost-estimation.md
 
 ## Project Flow
 
